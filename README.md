@@ -181,9 +181,9 @@ When a user starts speaking while the agent is talking (barge-in), ElevenLabs se
 
 ## Deployment
 
-Don't deploy this demo. As the warning at the top of this README explains, `GET /api/config` would let anyone start sessions on your Anam account. Run it locally with `bun run dev`.
+Don't deploy this demo. As the warning at the top of this README explains, `GET /api/config` would let anyone start sessions on your Anam account, and the ElevenLabs agent has to be public, so anyone with its ID can start conversations on your ElevenLabs account. Adding authentication to `/api/config` doesn't fix the second problem. Run the demo locally with `bun run dev`.
 
-The project still has its [Cloudflare Workers](https://workers.cloudflare.com/) config and a `deploy` script. Use them only after you put `/api/config` behind your own authentication.
+The project still has a [Cloudflare Workers](https://workers.cloudflare.com/) config and a `deploy` script from before this warning. Don't use them. To deploy an ElevenLabs agent with an Anam avatar, follow the [ElevenLabs Agents docs](https://anam.ai/docs/integrations/elevenlabs/agents) and the cookbook example linked at the top.
 
 ## Dependencies
 
