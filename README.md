@@ -181,14 +181,9 @@ When a user starts speaking while the agent is talking (barge-in), ElevenLabs se
 
 ## Deployment
 
-This project is configured for [Cloudflare Workers](https://workers.cloudflare.com/):
+Don't deploy this demo. As the warning at the top of this README explains, `GET /api/config` would let anyone start sessions on your Anam account. Run it locally with `bun run dev`.
 
-```bash
-# Build and deploy
-bun run deploy
-```
-
-Make sure to set your environment variables in the Cloudflare dashboard or via `wrangler secret put`.
+The project still has its [Cloudflare Workers](https://workers.cloudflare.com/) config and a `deploy` script. Use them only after you put `/api/config` behind your own authentication.
 
 ## Dependencies
 
